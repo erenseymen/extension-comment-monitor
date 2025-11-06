@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.github.extensioncommentmonitor</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Extension Comment Monitor</name>
+  <summary>Monitor comments on your installed Chrome extensions</summary>
+  <description>
+    <p>
+      Extension Comment Monitor is a GTK application that helps you keep track
+      of new comments on your installed Chrome and Brave browser extensions.
+      It provides an RSS reader-like interface to browse and filter extension
+      comments.
+    </p>
+  </description>
+  <launchable type="desktop-id">com.github.extensioncommentmonitor.desktop</launchable>
+  <provides>
+    <binary>extension-comment-monitor</binary>
+  </provides>
+</component>
+

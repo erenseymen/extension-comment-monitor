@@ -1,0 +1,25 @@
+app-id: com.github.extensioncommentmonitor
+runtime: org.gnome.Platform
+runtime-version: '45'
+sdk: org.gnome.Sdk
+command: extension-comment-monitor
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=x11
+  - --socket=fallback-x11
+  - --filesystem=home
+  - --filesystem=xdg-config/google-chrome:ro
+  - --filesystem=xdg-config/chromium:ro
+  - --filesystem=xdg-config/BraveSoftware:ro
+modules:
+  - name: extension-comment-monitor
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 src/main.py ${FLATPAK_DEST}/bin/extension-comment-monitor
+      - mkdir -p ${FLATPAK_DEST}/lib/python3.12/site-packages/
+      - cp -r src/extension_comment_monitor ${FLATPAK_DEST}/lib/python3.12/site-packages/
+    sources:
+      - type: dir
+        path: ../src
+

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Extension Comment Monitor
+Comment=Monitor comments on your installed Chrome extensions
+Exec=extension-comment-monitor
+Icon=com.github.extensioncommentmonitor
+Terminal=false
+Type=Application
+Categories=Network;Utility;
+StartupNotify=true
+
